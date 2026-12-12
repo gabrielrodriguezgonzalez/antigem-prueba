@@ -1,0 +1,10 @@
+node_modules/
+.next/
+dist/
+build/
+.cache/
+__pycache__/
+.venv/
+*.log
+.DS_Store
+Thumbs.db
